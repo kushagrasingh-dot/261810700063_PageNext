@@ -1,0 +1,125 @@
+body {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+  background-color: peachpuff;
+  color: #3b2a4a;
+}
+
+#site-header {
+  background-color: rgb(106, 27, 154);
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom: 8px solid #ff9800;
+  box-shadow: 0 6px 16px rgba(106, 27, 154, 0.5);
+}
+
+#site-header p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0;
+  color: #ffe0b2;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+h2 {
+  text-align: right;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  color: #c2185b;
+  font-size: 1.8rem;
+  margin-top: 2.5rem;
+}
+
+h3 {
+  color: #6a1b9a;
+  margin-top: 0;
+}
+
+main {
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 1rem;
+}
+
+section > p {
+  background-color: #fff8e1;
+  border-left: 6px solid #ff9800;
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.book-card {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 30%;
+  border: 3px dashed #c2185b;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(194, 24, 91, 0.25);
+}
+
+.book-card:hover {
+  background-color: #fff3e0;
+  border-color: #6a1b9a;
+}
+
+.price {
+  color: hsl(145, 70%, 30%);
+  font-size: 1.1rem;
+}
+
+.contact-list {
+  list-style-type: square;
+  color: #c2185b;
+  padding-left: 30px;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  color: #3b2a4a;
+}
+
+.contact-list i {
+  color: #ff9800;
+  margin-right: 6px;
+}
+
+.buttons {
+  text-align: center;
+  margin: 2.5rem 0;
+}
+
+.btn {
+  padding: 0.7em 1.5em;
+  border: 2px solid #6a1b9a;
+  border-radius: 25px;
+  background-color: #6a1b9a;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+.btn:hover {
+  background-color: #ffeb3b;
+  color: #6a1b9a;
+}
+
+footer {
+  background-color: #3b2a4a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  border-top: 5px solid #ff9800;
+}
